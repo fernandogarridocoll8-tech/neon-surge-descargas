@@ -4,143 +4,143 @@
  "archivos": [
   {
    "p": "audio/amb1.mp3",
-   "h": "138a6662fd26a95831bbb40ace6132461350d0ce25a681764fbec455c840be5e",
-   "s": 293799
+   "h": "6eb6953a19c8b47c487bf0df57ba7dbf5292d025157ee0328edc8135635b49e4",
+   "s": 287997
   },
   {
    "p": "audio/amb2.mp3",
-   "h": "56e03b7fbdb65db4b1133db566751ffba63b9b3be5b9972a17a18ca526aa61c9",
-   "s": 293799
+   "h": "4b6d5f068053cbc4ecf2eeed7ef900f2b47d0e454a859f0deec5e8a6c4697b52",
+   "s": 287997
   },
   {
    "p": "audio/amb3.mp3",
-   "h": "4df141c3ad850e5861bd7e155a753205834da6ea275f34c6223aef7d5386254c",
-   "s": 293799
+   "h": "169c5d1e18bf2ccbe79773ee9d8b900c4ffc8d399260dc92d1a92f04ee981c03",
+   "s": 287997
   },
   {
    "p": "audio/amb4.mp3",
-   "h": "38c3e5d9e89ea42e191cbf9c32dadb6a1c9aa38058abea9cd303c3dc4d90d298",
-   "s": 293799
+   "h": "feda0a1c108008e226347a001d666abf577aac1ac303f794dc056863e5c1a51e",
+   "s": 287997
   },
   {
    "p": "audio/amb5.mp3",
-   "h": "1d30b1f3a6f7faafd48c0faadf1761e6e7abbac2221e8fabceaeabfe37c8edb1",
-   "s": 293799
+   "h": "5920484d7669a36058eb657c66a3235fd93ab86994c47cc62e807a3b15748836",
+   "s": 287997
   },
   {
    "p": "audio/b1_fury.mp3",
-   "h": "6de3338b7fa3293d85537460a0070f852be61b048b705e85ad1e906e5edc5990",
-   "s": 1350327
+   "h": "6ee5e2ac1f941478e8d714e22d4db46127e66bd7706f21b036828f379ee4e977",
+   "s": 1344525
   },
   {
    "p": "audio/b1_main.mp3",
-   "h": "ee1f08975d3cb830a8c03f9cf4ad70c3f4b81e35dfb32694abf77a114e22f089",
-   "s": 1350327
+   "h": "8622946060fbe6d75e7732b03ba68e667be7114e51203e60bbc43fee3ce37f4f",
+   "s": 1344525
   },
   {
    "p": "audio/b2_fury.mp3",
-   "h": "11a7140a1d4f1a15e4e9d2373ba006a8c823b9e2ff5991c6288fab056006cbe1",
-   "s": 1388247
+   "h": "bf2bdb1269328ed2406291715a51509bdf874e14f1ffc3e9e0ef49b80439a1ce",
+   "s": 1382445
   },
   {
    "p": "audio/b2_main.mp3",
-   "h": "2eac34b87a87f47a8b8b480251a9b8a239daa2a872d33a8713e1abdd0788ef20",
-   "s": 1388247
+   "h": "e6d92cd1104510f9e496f9f0617bca2e4d912b1cbc43046c5f764f662c014b13",
+   "s": 1382445
   },
   {
    "p": "audio/b3_fury.mp3",
-   "h": "4fc071312110082fed314011907ae7da7ba2aceacb734ab43c1e0ca0ce02d40d",
-   "s": 1579767
+   "h": "bbd600f4bcd13cd460dcb1769b11d72beb8b18fa5cc5e98017613bc269dddb89",
+   "s": 1573965
   },
   {
    "p": "audio/b3_main.mp3",
-   "h": "14f44babaf64a97fe1754d25f4478d55fb23d07a5f6c320d524075ebb670ffd8",
-   "s": 1579767
+   "h": "81981f85f9d24038ce31d1b543219f75e5579fd650e08924a3b7a7427cbd30c7",
+   "s": 1573965
   },
   {
    "p": "audio/b4_fury.mp3",
-   "h": "a432342e707ead95a7ac25385dd2d0644f4a24d260fae06425c2ca29fb9ca5ec",
-   "s": 1388247
+   "h": "d742d3e23dccda4984a52360b5f8dc0710eba58722afc81f6defb698e8174aa7",
+   "s": 1382445
   },
   {
    "p": "audio/b4_main.mp3",
-   "h": "95b2eccbba496409f01d50f06889ec7bfe5bc3b2e4fce120476030eeceb05968",
-   "s": 1388247
+   "h": "833155a218b331a1fa81deef0e69f674ecfcbb3395375ae0f0946078523d7df5",
+   "s": 1382445
   },
   {
    "p": "audio/b5_act3.mp3",
-   "h": "6864a2145fdaeb21bbe79185d2828f0328a416f18e179e547f910563acc32deb",
-   "s": 1789527
+   "h": "443bf1ec2447e9053da77d10d03adedffd5d5c0e285ed30e33feb90b8a354d8a",
+   "s": 1783725
   },
   {
    "p": "audio/b5_fin.mp3",
-   "h": "8887f514a3e303f34223b214d07ffbeefd51b16bb1bfee1858c4cc2d0f3a24aa",
-   "s": 1050807
+   "h": "681f84a465ee983195433a76154109b8119c6f4c1814da51ca36812b33cc579b",
+   "s": 1045005
   },
   {
    "p": "audio/b5_fury.mp3",
-   "h": "4e1911921803307152e64b0d6b40fdb5ba3a491330d416e679180697c645e2e3",
-   "s": 1789527
+   "h": "aa35e85e24ef25875b2a8230b0d5f0255d97ff3448086b80e1f8fd240850b1ae",
+   "s": 1783725
   },
   {
    "p": "audio/b5_low.mp3",
-   "h": "cfc384047000d8062c0cb5bbe5b493578d6eee2cc0cb30ef68eead12bc2bdb08",
-   "s": 1789527
+   "h": "1113fff68185fc632cd802eda2ce2fc7f4c1d889875517272218a79373d9f491",
+   "s": 1783725
   },
   {
    "p": "audio/b5_main.mp3",
-   "h": "f0495a65de75147a2a945287cac69e04cc61216267ab692ff37994cbc51cc87c",
-   "s": 1789527
+   "h": "b248a8c976237446cc74caf3ab4e78c965adce69dd2649c330b0b4c652fa8117",
+   "s": 1783725
   },
   {
    "p": "audio/boom1.mp3",
-   "h": "3a66e4d4d0d9f530d55cc5841bb3fc976d37b41a1ab9b8857dd4164f1a7b0461",
-   "s": 102615
+   "h": "d3609ced7c6f72873e0c0faa3a943d94139fe8a64ba24d59c651470135176379",
+   "s": 96813
   },
   {
    "p": "audio/boom2.mp3",
-   "h": "35109cd5682810c6382d547b7837d26247541870bd310447107e0e6a6b64691f",
-   "s": 134871
+   "h": "4e4c9612bfc1c013f9a6a3ac0a5def180db32cf6a511df6b3f0210eb5e3f8d78",
+   "s": 129069
   },
   {
    "p": "audio/boom3.mp3",
-   "h": "4c5d74a0133c78d6911cd67f24f944c8979488a27c29487d14e672f04c4c5b19",
-   "s": 134871
+   "h": "0c66520a167ad76ea57b221b121fddb42d2d202fd56c9bc0ace16b158e905953",
+   "s": 129069
   },
   {
    "p": "audio/boom4.mp3",
-   "h": "c2aad346b331720a6798ba7543d08f9f3e92e4f54dd9fa12520b36b34b14c732",
-   "s": 134871
+   "h": "1afba9b893b2567717cd0d55a4e505171f408f9b935ece12ac8a764f2e7a039d",
+   "s": 129069
   },
   {
    "p": "audio/forge.mp3",
-   "h": "a2c6597835bd9a0d84c44ead38cb7f90a8d1a77602ddbe673f0fb3c663606ded",
-   "s": 1124727
+   "h": "7315c2a51f7b2a83c1fce3e777ed4c5aaf5807bcc530bae96ad594005fe4c01a",
+   "s": 1118925
   },
   {
    "p": "audio/menu.mp3",
-   "h": "02d1e672debd5970a5d3abc57894d040e97374e98e64f3044725da146905a993",
-   "s": 1936887
+   "h": "b5daeeafe86857c919cbc333b6db3cd1539a3ac9c09d9f01d06ea984d6e0c5f3",
+   "s": 1931085
   },
   {
    "p": "audio/muerte1.mp3",
-   "h": "9636602b3b75a380768196cbaab7495ec6c86c0c0cc4fc563af27226f33cbc60",
-   "s": 134871
+   "h": "61b409181437590b2ad097dbf31b3fb7c7dd2364fb71f7dde368af6b9292c7ab",
+   "s": 129069
   },
   {
    "p": "audio/muerte2.mp3",
-   "h": "73128efe551d98c8879e23c2d951a87f05dc7d9091b3a1dedd722b59a582e95b",
-   "s": 118743
+   "h": "bf30b90740328816c60180366bebad416b79fd6a0dcc593a5f93844fb84afe89",
+   "s": 112941
   },
   {
    "p": "audio/muerte3.mp3",
-   "h": "c2504ab6e3408cb10ad5333b35e05636089334b59c31384e4ca6f87ac839cd74",
-   "s": 134871
+   "h": "ea3f6840a633b08828bd74d37aa0c6a323b4bafcd07d7c841b13e954944350c1",
+   "s": 129069
   },
   {
    "p": "audio/muerte4.mp3",
-   "h": "32119e8a983e3dd76df8dfe5233afce5425b2b738e6838908ffa81a72ea5904c",
-   "s": 134871
+   "h": "6d64422ff4c6069fb3f8ad140cd58e61afd922f9a9c2f447219e52b455458a34",
+   "s": 129069
   },
   {
    "p": "audio/sfx.mp3",
@@ -149,98 +149,98 @@
   },
   {
    "p": "audio/sub808.mp3",
-   "h": "9a689bdaaf66c8b6cc1a1f304af7705c4784e456a58371e7d76970b65593dfa7",
-   "s": 80727
+   "h": "56fbfc2fddac3e9f245d782fa50ccb4ca79978b0955ec03f463ab5023d428f15",
+   "s": 74925
   },
   {
    "p": "audio/tension.mp3",
-   "h": "5cd5c3f8dee185e745afcf62a5e55f4c910eefbe8c4a7873d7983cc9ce5b5781",
-   "s": 292887
+   "h": "fe920b68f1387cbc3f9724e818eae66551876dc72740f878bcc21bb643202084",
+   "s": 287085
   },
   {
    "p": "audio/tree.mp3",
-   "h": "14338045dc65028b978fafc30af8355092d25dc7619317c99e978efa4e49036c",
-   "s": 1216887
+   "h": "340110565cea31af8dc22e22a2794c92c2768c98c9cf47ab86eb4cee19a2d3dc",
+   "s": 1211085
   },
   {
    "p": "audio/victoria.mp3",
-   "h": "b0ea35c94f0f3a5b5f53f5c958545cb2bf3ce832f98ff923284caf954afe5273",
-   "s": 299127
+   "h": "5a69ec3d140a29f78de7dc481e40b6af02c9cc799a10308e8cf03d2d32bebfb4",
+   "s": 293325
   },
   {
    "p": "audio/z1_calm.mp3",
-   "h": "f9879451d4c3a003d43fb6ec0a4ed8841ec9dd7f6d96d4ad3439e3e5b8a557e8",
-   "s": 1067127
+   "h": "afb98e8f3430dac44804fa30822c9634fabe7c19ec3169a16d87f2ccfd0e4b13",
+   "s": 1061325
   },
   {
    "p": "audio/z1_full.mp3",
-   "h": "1e5a89a9f51ad17a77fef0858e8a5499e512329cb8ec4b8ccac267128cf9338c",
-   "s": 1066647
+   "h": "915f84f6dfaa890f9d85265fa147e82809833da2ef9ff6b192674dc82e63cbbc",
+   "s": 1060845
   },
   {
    "p": "audio/z1_mid.mp3",
-   "h": "0b5cff6e388c9161acfff21dac1e077db492338895702fce083ee095206a3c2f",
-   "s": 916887
+   "h": "4fc11bd41a692eed515bd89cc921b2fd01d4ab49abc610ddcd67556369098cf9",
+   "s": 911085
   },
   {
    "p": "audio/z2_calm.mp3",
-   "h": "25de01804062f5a0483357067c5a50f523987eae789770ba8d467f874b40c31a",
-   "s": 1020087
+   "h": "1f6ccc2a7c3af157beb790622b39a3981271b203ba9dd194b9307a8cc1741153",
+   "s": 1014285
   },
   {
    "p": "audio/z2_full.mp3",
-   "h": "5eec0bde7619630d1286b258a0ca8e32e68994062744913f20c1ba782d4982c6",
-   "s": 1163127
+   "h": "5af51f686a8651e543bcb5b141839c3521b9a0c950672217f98e5ed4e6250f85",
+   "s": 1157325
   },
   {
    "p": "audio/z2_mid.mp3",
-   "h": "98ffa6edb74cb174f5c3c99d3915796d7070ae298bbc94267e77c25d90ea352c",
-   "s": 1163127
+   "h": "abce0d51a25f7fcbe2c9146229300e8892c039c9b016ce5059b5a45a6536344d",
+   "s": 1157325
   },
   {
    "p": "audio/z3_calm.mp3",
-   "h": "13d9af24b53e0898711596a6337bf448df126340c7707e040def637cff5fd4b1",
-   "s": 1137207
+   "h": "84160d287f8a38486a6e29f2720c83ca73ee581130c7b1569335b5b1c3682c90",
+   "s": 1131405
   },
   {
    "p": "audio/z3_full.mp3",
-   "h": "b3842a6b1e4b1530c6de065801861d050864ee3c9fb25f8fa0e249ae9b76162c",
-   "s": 1137207
+   "h": "f1de17b4fe83b8e8af3555b5f678a2a352273efb21c71eab86774e83ee916c40",
+   "s": 1131405
   },
   {
    "p": "audio/z3_mid.mp3",
-   "h": "cfd419ac04287453921ddffe7004db494ec2a738106ef931404e74d4e5e5cfe4",
-   "s": 1137207
+   "h": "e0e17b5a25cd7198497b326094ff5d3c5ccc1f4acb3a3999ff8a381ba8d92acc",
+   "s": 1131405
   },
   {
    "p": "audio/z4_calm.mp3",
-   "h": "1e757fb3288cd8540046eb1619fca62e79634d22935b0e42188184be07bdfc77",
-   "s": 1064247
+   "h": "b630147b06f1905fdcd017e2f5c2970ac4a15936395a68a6b1dc46bfe9bf8099",
+   "s": 1058445
   },
   {
    "p": "audio/z4_full.mp3",
-   "h": "599e8c35e1cde06e543653c1fca22001bbb610271e2804465ad750943fae1fef",
-   "s": 1064247
+   "h": "29666212a006e2e756dd24a29103689e38f0085641cf4bd55ab0ae17b082f658",
+   "s": 1058445
   },
   {
    "p": "audio/z4_mid.mp3",
-   "h": "97747faba1a8c18afbd10341ab5885be4343792c2b212fa6af30084004e2ad85",
-   "s": 1064247
+   "h": "14d4d3bdeaf3407726e48c213a10fa2803dff43b332bbfd77dcb9e91c07cddd9",
+   "s": 1058445
   },
   {
    "p": "audio/z5_calm.mp3",
-   "h": "39a68e2f0b2d462eadef035bae8165decb33efb84491ec86a91f3ddb28496960",
-   "s": 1114167
+   "h": "be497792225d0bbd42e5572dc6d9a7140bb0335709632dfadbf24237c5ce1fe8",
+   "s": 1108365
   },
   {
    "p": "audio/z5_full.mp3",
-   "h": "e4ae45714428ac879df5d7f61cd7245548f2cffd07c80b349ad385d5823684e6",
-   "s": 1114167
+   "h": "9a503163a7aea8211d2e3837be171c241a2c0ac0732b9ddc562610792d40abdd",
+   "s": 1108365
   },
   {
    "p": "audio/z5_mid.mp3",
-   "h": "559e5b3de11adfbaeb960c9b0a89caa3eba3956f95db38d5c11218ae941e2928",
-   "s": 1114167
+   "h": "7c71330aa275a8f5f47e044c01c33a6f206a0388a39147c70dc502f51b5b87f9",
+   "s": 1108365
   },
   {
    "p": "neon-surge.html",
