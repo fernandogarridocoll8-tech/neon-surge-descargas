@@ -1,6 +1,6 @@
 {
- "serie": 351,
- "version": "PRUEBA v351 \u00b7 26/12/2026",
+ "serie": 352,
+ "version": "PRUEBA v352 \u00b7 26/12/2026",
  "archivos": [
   {
    "p": "audio/amb1.mp3",
@@ -244,12 +244,12 @@
   },
   {
    "p": "neon-surge.html",
-   "h": "5d1a19b1b10797133ff29ba494b86f129169e724b3895507d74a3c174c36d3b0",
-   "s": 4342689
+   "h": "f61ee16a621ff873eda5b4b633ee9abfbcd4dc8796f1611dfad1812ddc698625",
+   "s": 4382453
   },
   {
    "p": "version.json",
-   "h": "2e66a4e346e6bc17600c14f8ce18dfa45c05d7fb060cb4e1ff0e190dd53d6659",
+   "h": "b9d9af37190bbe20b4730ca189b3ee8367d366799a71f4724a1c7437ff31ead2",
    "s": 100
   }
  ]
