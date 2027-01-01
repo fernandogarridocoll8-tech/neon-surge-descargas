@@ -1,6 +1,6 @@
 {
- "serie": 389,
- "version": "PRUEBA v389 \u00b7 01/01/2027",
+ "serie": 390,
+ "version": "PRUEBA v390 \u00b7 01/01/2027",
  "archivos": [
   {
    "p": "audio/amb1.mp3",
@@ -244,13 +244,13 @@
   },
   {
    "p": "neon-surge.html",
-   "h": "cbebc1d7b8157f26c0406a26635b6d4233d17260cf84e81c227faec48bfa386b",
-   "s": 5440799
+   "h": "0c98f13ccd9aa66e40c095531d1320c6360523df4526066781f42e7ac536f88d",
+   "s": 5441520
   },
   {
    "p": "version.json",
-   "h": "0c20207a1454b7bb9f4237d1a8ee50f7e6d78760b6100e06ead32d0fb042691c",
-   "s": 145
+   "h": "186c692ac7753e8a4d38984290f3c496de6bf831111f3ba1842df3965bfe6daa",
+   "s": 126
   },
   {
    "p": "audio/amb6.mp3",
