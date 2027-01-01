@@ -1,6 +1,6 @@
 {
- "serie": 378,
- "version": "PRUEBA v378 \u00b7 31/12/2026",
+ "serie": 382,
+ "version": "PRUEBA v382 \u00b7 01/01/2027",
  "archivos": [
   {
    "p": "audio/amb1.mp3",
@@ -144,8 +144,8 @@
   },
   {
    "p": "audio/sfx.mp3",
-   "h": "f55fbb894a297a3325fabcdb73089a8c35970055845b40102aab06f0cfa5f454",
-   "s": 6014869
+   "h": "c4c27a7ede4fefc6d4822c3c4655513781b7c877d7ece67a91c736c06d822b37",
+   "s": 6323989
   },
   {
    "p": "audio/sub808.mp3",
@@ -244,13 +244,43 @@
   },
   {
    "p": "neon-surge.html",
-   "h": "f32c7914c8b71e186a764f946a0451676c0cf158f760baca58007b5ad377e12d",
-   "s": 5301914
+   "h": "89f25e9b89cf20f301a0a46898b4bcf7c3ef8dfa950775c50f4b86550c4e87e7",
+   "s": 5376435
   },
   {
    "p": "version.json",
-   "h": "156dd413aac25d8db02148a38e5520887160b9abbc13cf9d3d8da66011043fed",
-   "s": 98
+   "h": "c345e75d8862a53e89e578a86b6c7ae4b558b84e2bb2f1b24b99287ab4d65d03",
+   "s": 126
+  },
+  {
+   "p": "audio/amb6.mp3",
+   "h": "a476c7c5dc97f8bdfd4d09fe2e9e707fea201c4771555d41176b15ac41cfdb56",
+   "s": 293774
+  },
+  {
+   "p": "audio/b6_fury.mp3",
+   "h": "d9935ec1403d895bc5efd80357eeffe4d26607f20fcadf7d29388082c4aece87",
+   "s": 916862
+  },
+  {
+   "p": "audio/b6_main.mp3",
+   "h": "b2ab41eebf5f60d93d9dc88d8d70a4010e548012262718c7aa76c811dd1db6ef",
+   "s": 1067102
+  },
+  {
+   "p": "audio/z6_calm.mp3",
+   "h": "639947b71fbf8f5326cb81d35aacacf50a0b926c1a4aed6f949d680b7c17068e",
+   "s": 1009982
+  },
+  {
+   "p": "audio/z6_full.mp3",
+   "h": "f6a5f86622ca5567577021b88bf58c073e424817db8170ab57bc20c6e69a1b3b",
+   "s": 1175582
+  },
+  {
+   "p": "audio/z6_mid.mp3",
+   "h": "30d8a615044f17e9143ec5f8f63212b9b93446c6a214501f63c7bf7257de31a1",
+   "s": 1009982
   }
  ]
 }
